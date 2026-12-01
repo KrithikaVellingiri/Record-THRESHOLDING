@@ -101,4 +101,4 @@ plt.imshow(otsu_thresholded, cmap='gray')
 
 ##  Result
 
-Thus, the Hough Transform is implemented successfully to detect straight lines in the input image.
+Thus, segmenting the image using global thresholding, adaptive thresholding and Otsu's thresholding is implemented successfully.
